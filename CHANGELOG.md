@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.3](https://github.com/smarter-sh/smarter-extension-weather/compare/v0.2.2...v0.2.3) (2026-12-29)
+
+### Bug Fixes
+
+* import the Extension api from its current path ([93dcd15](https://github.com/smarter-sh/smarter-extension-weather/commit/93dcd157aefe0995ca342106f318c16982535d56))
+
 ## [0.2.2](https://github.com/smarter-sh/smarter-extension-weather/compare/v0.2.1...v0.2.2) (2026-10-28)
 
 ### Performance
