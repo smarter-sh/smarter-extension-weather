@@ -6,7 +6,7 @@ from unittest.mock import MagicMock, patch
 import googlemaps
 import numpy as np
 from pydantic import SecretStr
-from smarter.apps.llmtool.extension.testing import call_tool, tool_context
+from smarter.apps.backoffice.llmtool.extension.testing import call_tool, tool_context
 
 from weather.models import Conditions
 from weather.services import UNITS, ForecastError, GeocodingError, Place, Weather, geocode, weather

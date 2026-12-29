@@ -1,7 +1,7 @@
 """The weather extension's tools."""
 
 from pydantic import JsonValue
-from smarter.apps.llmtool.extension import ExtensionContext, ExtensionToolError, SmarterExtensionTool
+from smarter.apps.backoffice.llmtool.extension import ExtensionContext, ExtensionToolError, SmarterExtensionTool
 
 from .models import WeatherArguments, WeatherResult
 from .services import UNITS, ForecastError, GeocodingError, geocode, weather
